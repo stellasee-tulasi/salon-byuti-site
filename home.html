@@ -54,7 +54,7 @@
   <div class="rail"><div class="num">02</div><div class="ln"></div><div class="pill" data-et="Teenused">Услуги</div><div class="ln2"></div></div>
   <div class="col">
     <div class="acc">
-      <div class="acc-item on">
+      <div class="acc-item">
         <button class="acc-head"><span class="name" data-et="Juuksurisalong">Парикмахерский зал</span><span class="idx">(01)</span></button>
           <div class="acc-img"><img src="img/uslugi-pricheska.png" alt="Праздничная причёска с косами и розой"></div>
         <div class="acc-body">
@@ -222,9 +222,6 @@
       acc.classList.toggle('has-open', !was);
     });
   });
-  var first = document.querySelector('.acc-item.on');
-  first.querySelector('.acc-body').style.height = 'auto';
-  acc.classList.add('has-open');
 
   /* появление при прокрутке: срабатывает, когда блок поднялся до 80% высоты окна */
   var targets = document.querySelectorAll('.rail, .cols3, .works-wrap, .sw, .fd, .mk');
